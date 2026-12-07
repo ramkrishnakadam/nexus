@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus</title>
+  <script src="/static/theme.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div id="app">
+    <nav id="activity" aria-label="Sections"></nav>
+    <aside id="sidebar">
+      <div class="side-head">
+        <div class="brand"><span class="logo">◈</span> Nexus</div>
+        <button id="theme" class="icon" title="Theme: light / dark / system"></button>
+      </div>
+      <div class="side-actions">
+        <button id="new-chat" class="primary">+ New chat</button>
+        <button id="new-project" class="icon" title="New project folder">📁</button>
+      </div>
+      <div id="chat-list"></div>
+    </aside>
+    <main id="main">
+      <header id="chat-head">
+        <div id="chat-title" class="title">Nexus</div>
+        <div class="picker-wrap">
+          <button id="model-btn" class="model-btn">Choose model ▾</button>
+          <div id="model-menu" class="menu hidden"></div>
+        </div>
+      </header>
+      <section id="messages" aria-live="polite"></section>
+      <footer id="composer">
+        <textarea id="input" rows="1" placeholder="Message Nexus…  (Enter to send, Shift+Enter for a new line)"></textarea>
+        <button id="send" class="primary">Send</button>
+      </footer>
+    </main>
+    <aside id="pane" class="hidden"></aside>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
